@@ -2,6 +2,8 @@ server
 server.exe
 *.o
 *.out
-data/
 *.db
 *.tmp
+data/
+node_modules/
+*.exe
