@@ -8,3 +8,6 @@ data/
 node_modules/
 *.exe
 .exe
+data/
+node_modules/
+*.exe
