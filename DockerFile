@@ -1,0 +1,19 @@
+FROM debian:bookworm-slim
+
+RUN apt-get update && \
+    apt-get install -y --no-install-recommends gcc libc6-dev ca-certificates tzdata && \
+    rm -rf /var/lib/apt/lists/*
+
+WORKDIR /app
+COPY server.c index.html script.js style.css /app/
+
+RUN gcc -std=c11 -O2 -Wall -Wextra -pthread server.c -o /app/server && \
+    mkdir -p /app/data
+
+ENV PORT=8080
+ENV DATA_DIR=/app/data
+ENV TZ=Asia/Kolkata
+
+VOLUME ["/app/data"]
+EXPOSE 8080
+CMD ["./server"]

@@ -1,0 +1,7 @@
+server
+server.exe
+*.o
+*.out
+data/
+*.db
+*.tmp
