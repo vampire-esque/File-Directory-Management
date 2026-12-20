@@ -2,7 +2,6 @@
     #define __USE_MINGW_ANSI_STDIO 1
     #define WIN32_LEAN_AND_MEAN
     #include <winsock2.h>
-    #include <ws2tcpip.h>
     #include <direct.h>
     #include <io.h>
     #include <fcntl.h>
